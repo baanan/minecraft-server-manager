@@ -1,0 +1,3 @@
+[submodule "lib/minecraft-backup"]
+	path = lib/minecraft-backup
+	url = https://github.com/nicolaschan/minecraft-backup.git
